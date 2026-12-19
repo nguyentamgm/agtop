@@ -137,7 +137,7 @@ def is_wsl() -> bool:
 
 
 # ---------------------------------------------------------------- Claude Code
-CLAUDE_RE = re.compile(r"^(Current [^:]+): (\d+)% used(?: · resets (.+?) \((.+?)\))?", re.M)
+CLAUDE_RE = re.compile(r"^(Current [^:]+): (\d+)% used(?:[^\n]*?· resets (.+?) \((.+?)\))?", re.M)
 
 
 def _claude_label(raw: str) -> str:
